@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Postbox — Private Gmail Sending Tool</title>
+  <meta name="description" content="Postbox is a private email sending and scheduling application that connects authorized Gmail accounts via the official Gmail API and Google OAuth 2.0.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <svg class="brand-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+          <path d="M3.5 6.5L12 13L20.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Postbox</span>
+      </a>
+      <nav aria-label="Site navigation" class="site-nav">
+        <a href="./index.html" aria-current="page">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <h1>Postbox</h1>
+      <p class="lead">
+        A private, personal email sending and scheduling tool built to connect authorized Gmail accounts through the official Gmail API and Google OAuth 2.0.
+      </p>
+      <p class="note">
+        Postbox is a privately operated utility for personal use and is not open for public sign-ups.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="what-it-does">
+      <h2 id="what-it-does">What Postbox does</h2>
+      <ul class="feature-list">
+        <li>
+          <strong>Multi-account Gmail connection:</strong> Connects user-authorized Gmail accounts using Google OAuth 2.0 with minimal sending permissions.
+        </li>
+        <li>
+          <strong>Simple email composition:</strong> Lets authorized owners choose a connected sender address and send plain-text emails directly through the Gmail API.
+        </li>
+        <li>
+          <strong>Scheduled and paced delivery:</strong> Supports scheduling emails and automatic daily sending limits per connected account in line with Gmail policies.
+        </li>
+        <li>
+          <strong>Recipient opt-out protection:</strong> Enforces a local opt-out list so blocked recipients cannot be emailed immediately or by scheduled jobs.
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="google-data-summary">
+      <h2 id="google-data-summary">How Google account access is used</h2>
+      <p>
+        Postbox requests only the minimum Google OAuth permissions required to identify connected sender accounts (<code>userinfo.email</code>, <code>userinfo.profile</code>) and transmit user-approved outgoing messages (<code>gmail.send</code>). Postbox does not read, scan, modify, or delete messages in your Gmail inbox.
+      </p>
+      <p>
+        For full details on data handling, encryption, and revoking access, read the
+        <a href="./privacy.html">Postbox Privacy Policy</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Postbox — Private Gmail Sending Tool</span>
+      <a href="./privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
